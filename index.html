@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ali Emre Arar — AI Engineering Portfolio</title>
+<meta name="description" content="Computer vision research and machine learning projects by Ali Emre Arar, an AI engineering student at Hacettepe University in Ankara.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--blue:#224ced;--line:#ced3df}body{margin:0;background:#f8f9fc;color:#11192e;font:16px Arial,sans-serif}main{width:min(1160px,89%);margin:auto}nav,header,footer,.row,.actions{display:flex;align-items:center;justify-content:space-between}nav{height:86px;border-bottom:1px solid var(--line);font-size:15px}a{color:inherit;text-decoration:none}a:hover,summary:hover{color:var(--blue)}nav div,.actions{display:flex;gap:28px}.logo{font-size:25px;font-weight:900;letter-spacing:-2px}b,.logo span,article a,footer a{color:var(--blue)}header{padding:65px 0 72px;min-height:560px}header div{position:relative;z-index:1}small,time,button{font:12px/1.5 Consolas,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--blue)}h1,h2,h3,p{margin:0}h1{font-size:clamp(70px,8.3vw,114px);letter-spacing:-.078em;line-height:.91;margin:26px 0}p{line-height:1.6;color:#48546a;max-width:52ch}header p{font-size:19px;max-width:39ch}.actions{justify-content:start;margin-top:30px;font-size:15px;font-weight:bold}.primary{background:var(--blue);color:white;padding:16px 21px;border-radius:8px}.primary:hover{background:#132f9b;color:white}figure{width:49%;margin:0;position:relative;flex:none}canvas{width:100%;display:block}figcaption{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}button{cursor:pointer;border:none;background:none;padding:6px}section,footer{border-top:1px solid var(--line);padding:54px 0 78px}h2{font-size:clamp(36px,4vw,56px);letter-spacing:-.055em;margin-bottom:32px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{border:1px solid #dce1ed;border-radius:15px;background:white;padding:30px;display:flex;flex-direction:column;align-items:start}article:first-child{background:#13214b;color:white;border-color:transparent}article:first-child p,article:first-child small,article:first-child a{color:#d4dfff}h3{font-size:26px;letter-spacing:-.04em;margin:14px 0 10px}article a{margin-top:auto;padding-top:24px;font-weight:bold}article a:hover,footer a:hover{text-decoration:underline}details{margin-top:20px}summary{cursor:pointer;font-weight:bold}details p{padding-top:12px}.row{align-items:baseline;gap:20px;border-top:1px solid var(--line);padding:24px 0}.row h3{margin:0 0 6px}.row>div{flex:1}.row p{flex:1.3}time{display:block;margin-top:10px;color:#526078}footer{flex-wrap:wrap;gap:20px}footer h2{margin:0}footer a{font-size:clamp(18px,3vw,34px);letter-spacing:-.04em}
+@media(max-width:800px){header,.row{display:block}header{padding:48px 0}figure{width:min(100%,460px);margin:22px auto 0}.grid{grid-template-columns:1fr}nav div,.actions{gap:15px}nav{font-size:14px;height:70px}.row p{margin-top:12px}article{padding:24px}header p{font-size:17px}section{padding:36px 0}h1{font-size:clamp(62px,16vw,94px)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><main><nav><a class="logo" href="#" aria-label="Home">AEA<span>.</span></a><div><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact ↗</a></div></nav>
+<header><div><small>AI Engineering &nbsp; / &nbsp; Ankara, Türkiye</small><h1>Ali Emre<br>Arar<b>.</b></h1>
+<p>I study AI engineering at Hacettepe University. I build computer vision models and tools for exploring financial data with natural language.</p>
+<div class="actions"><a class="primary" href="#work">View projects ↓</a><a href="https://github.com/AliEmreArar">GitHub ↗</a><a href="https://www.linkedin.com/in/ali-emre-arar-823504298/">LinkedIn ↗</a></div></div>
+<figure><canvas width="1100" height="910" aria-label="A slowly rotating trefoil knot made of blue points"></canvas><figcaption><small>Fig. 01 &nbsp; / &nbsp; 3D point cloud</small><button type="button">Ⅱ Pause</button></figcaption></figure></header>
+<section id="work"><h2>Selected projects</h2><div class="grid">
+<article><small>01 / Financial ML · Personal project</small><h3>FinSent</h3><p>How do markets react to company announcements? I paired 254,000 disclosures with 2.3 million daily price records and built a dashboard to explore sentiment and test trading ideas.</p><details><summary>Model evaluation</summary><p>I trained gradient-boosted rankers on roughly 1.5 million stock-days. Daily rank correlation averaged about 0.10 on a one-year holdout. I also tested portfolios with transaction costs.</p></details><a href="https://github.com/AliEmreArar/finsent">View source ↗</a></article>
+<article><small>02 / Computer vision · Team captain</small><h3>TEKNOFEST</h3><p>I trained YOLO11 and RF-DETR on more than 50,000 images. Our team achieved 0.93 AP@50 and won the 2025 Most Innovative Software Award in the Aviation AI competition.</p><details><summary>Handling small objects</summary><p>I split large images into tiles, filtered detections and merged labels across tile boundaries. For reference-based search, I combined visual similarity ranking with a quantized Qwen model to verify matches.</p></details></article>
+<article><small>03 / Graduation research · ASELAB</small><h3>Recognition across clothing changes</h3><p>Can a retrieval model match the same person after an outfit change? I generate synthetic examples with diffusion models and benchmark retrieval when faces are blurred or partially hidden.</p></article>
+<article><small>04 / Data engineering · Team project</small><h3>Deer Lake House</h3><p>I contributed financial data processing to a lakehouse that brings together Turkish banking, fund and market data. The team’s query agent translates questions into SQL and validates results against stored data.</p><details><summary>Data pipeline</summary><p>Apache Iceberg tables separate raw, cleaned and curated data. Schema checks and lineage records help trace a result from a Trino query back to its source.</p></details></article>
+<article><small>05 / Multimodal retrieval · ASELSAN</small><h3>Technical document search</h3><p>I combined document layout detection, vision-language models and reranking to retrieve evidence from technical documents. I then automated comparisons between extracted requirements and a reference set.</p></article>
+<article><small>06 / Machine learning · Coursework</small><h3>Global weather prediction</h3><p>I compared classifiers on meteorological data. In my experiments, random forest reached 96% accuracy, logistic regression 82% and nearest neighbors after PCA 77%.</p><a href="https://github.com/AliEmreArar/Weather-Forecast-Project">View source ↗</a></article></div></section>
+<section id="experience"><h2>Experience</h2>
+<div class="row"><div><h3>ASELAB</h3>Computer Vision Researcher<time>Mar 2026 – Present</time></div><p>At the joint Hacettepe University and ASELSAN lab, I benchmark text-to-image retrieval models for person and vehicle re-identification.</p></div><div class="row"><div><h3>SpaceXAI</h3>AI Tutor<time>Dec 2025 – Sep 2026</time></div><p>I created, reviewed and annotated training examples across multiple data types for large language models.</p></div><div class="row"><div><h3>ASELSAN</h3>Intern<time>Jul – Aug 2026</time></div><p>I built a visual RAG pipeline with DocLayout-YOLO and Qwen for technical document analysis.</p></div><div class="row"><div><h3>TÜBİTAK SAGE</h3>Long-Term Intern<time>Dec 2025 – Jun 2026</time></div><p>I researched deep learning architectures for detecting small objects in challenging scenes.</p></div><div class="row"><div><h3>Baykar Technologies</h3>Intern<time>Jun – Aug 2025</time></div><p>I adjusted Linux initialization and system configuration on NVIDIA Jetson Orin to shorten startup time and reduce memory use.</p></div>
+</section><section><h2>Education &amp; leadership</h2><div class="row"><div><h3>Hacettepe University</h3>B.Sc. in Artificial Intelligence Engineering<time>2022 – Present · GPA 3.39 / 4.00</time></div><p>I co-founded the university’s TEKNOFEST community and served as general secretary. In 2025, I joined 49 other students at inzva Winter Camp to study graph algorithms and dynamic programming.</p></div></section>
+<footer id="contact"><h2>Get in touch</h2><a href="mailto:araraliemre@gmail.com">araraliemre@gmail.com ↗</a><a href="#" aria-label="Back to top">↑</a></footer></main>
+<script>
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),button=document.querySelector('button'),points=[];
+function knot(t){return [Math.sin(t)+2*Math.sin(2*t),Math.cos(t)-2*Math.cos(2*t),-Math.sin(3*t)]}
+for(let i=0;i<350;i++){
+ let t=i*Math.PI/175,[x,y,z]=knot(t),[a,b,c]=knot(t+.001);
+ a-=x;b-=y;c-=z;
+ let r=Math.hypot(a,b),s=Math.hypot(a,b,c);
+ for(let j=0;j<40;j++){
+ let u=j*Math.PI/20+t,v=.55*Math.cos(u),w=.55*Math.sin(u);
+ points.push([x-b*v/r-a*c*w/r/s,y+a*v/r-b*c*w/r/s,z+r*w/s])
+ }}
+let angle=.45,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,frame,last=0;
+function draw(now=0){
+ if(now-last<33&&now>0){frame=requestAnimationFrame(draw);return}
+ angle+=Math.min(now-last,60)*.00021;last=now;
+ let co=Math.cos(angle),si=Math.sin(angle);
+ ctx.clearRect(0,0,1100,910);
+ for(let [x,y,z] of points){
+ let X=x*co+z*si,Z=z*co-x*si,Y=y*.88-Z*.475,D=Z*.88+y*.475;
+ ctx.fillStyle=D>0?'#153ed8':'#638eff';ctx.globalAlpha=.59+D*.114;
+ let d=3.7+D*.55;ctx.fillRect(550+139*(X*.94-Y*.34),470+139*(X*.34+Y*.94),d,d)
+ }
+ button.textContent=playing?'Ⅱ Pause':'▷ Play';
+ if(playing)frame=requestAnimationFrame(draw)
+}
+button.onclick=()=>{playing=!playing;cancelAnimationFrame(frame);last=0;draw()};draw()
+</script></body></html>
